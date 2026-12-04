@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local data and exports
+*.csv
+*.xlsx
+*.xls
+*.log
+
+# Resume files and private candidate data
+*.pdf
+*.doc
+*.docx
+
+# Streamlit local configuration
+.streamlit/secrets.toml
+
+app_backup.py
+*.pdf
+.venv/
+__pycache__/
+.env

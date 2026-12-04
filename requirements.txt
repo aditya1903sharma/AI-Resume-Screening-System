@@ -1,0 +1,6 @@
+
+streamlit
+pymupdf
+pandas
+scikit-learn
+python-dotenv
